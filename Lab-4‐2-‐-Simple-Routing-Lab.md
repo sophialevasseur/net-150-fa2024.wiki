@@ -1,4 +1,4 @@
-**# Tech Journal: **
+## **Tech Journal:**
 A brief (one sentence) summary describing what you did in the lab.
 
 
@@ -11,7 +11,8 @@ Any problems you ran into during the lab, and what troubleshooting steps you too
 
 
 
-**# Add to Tech Journal:**
+## **Add to Tech Journal:**
+
 How do you set the gateway address on a workstation in Packet Tracer?
 
 
