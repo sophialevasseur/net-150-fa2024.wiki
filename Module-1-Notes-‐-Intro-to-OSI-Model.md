@@ -5,7 +5,9 @@
 
 ## **OSI Layers**
 7th. Application Layer
-6th. Presentation ;Layer
+
+6th. Presentation Layer
+
 5th. Session Layer
 4th. Transport Layer
 3rd. Network Layer
