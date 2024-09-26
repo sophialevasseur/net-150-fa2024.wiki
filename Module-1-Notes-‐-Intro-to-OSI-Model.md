@@ -4,13 +4,13 @@
 
 
 ## **OSI Layers**
-7. Application Layer
-6. Presentation ;Layer
-5. Session Layer
-4. Transport Layer
-3. Network Layer
-2. Datalink Layer
-1.Physical layer
+7th. Application Layer
+6th. Presentation ;Layer
+5th. Session Layer
+4th. Transport Layer
+3rd. Network Layer
+2nd. Datalink Layer
+1st.Physical layer
 
 
 ## **Layer Analogies**
