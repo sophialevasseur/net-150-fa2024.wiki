@@ -9,9 +9,13 @@
 6th. Presentation Layer
 
 5th. Session Layer
+
 4th. Transport Layer
+
 3rd. Network Layer
+
 2nd. Datalink Layer
+
 1st.Physical layer
 
 
