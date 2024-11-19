@@ -1,12 +1,12 @@
 **# Routing**
 * Difference between switching and routing tables
 * Switching is Layer 2
-- Look at Layer 2 headers and monitor the MAC address
-- Switches keep track of MAC addresses and the ports they are on
-- Will forward packets to the appropriate port based on MAC
+- *Look at Layer 2 headers and monitor the MAC address
+- *Switches keep track of MAC addresses and the ports they are on
+- *Will forward packets to the appropriate port based on MAC
 * Routing is Layer 3
-- Builds table of Network IDs and the IP of the next router in that direction
-- Inspects packets for NetID of IP address and forwards to next router on the way
+- *Builds table of Network IDs and the IP of the next router in that direction
+- *Inspects packets for NetID of IP address and forwards to next router on the way
 
 * Contents of a routing table
 - Network Address: The address of a network
